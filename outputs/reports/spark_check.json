@@ -1,0 +1,12 @@
+{
+  "spark_version": "4.3.0",
+  "rows": 34061,
+  "input_partitions": 2,
+  "parquet_partitions_by_year": [
+    2024,
+    2025
+  ],
+  "max_abs_difference_vs_pandas": 0.0,
+  "results_match": true,
+  "seconds": 10.4
+}

@@ -1,0 +1,5 @@
+bucket,customers,revenue
+1 order,324,895872.1
+2-5 orders,882,9633652.85
+6-15 orders,1161,36986386.4
+16+ orders,741,62683168.05

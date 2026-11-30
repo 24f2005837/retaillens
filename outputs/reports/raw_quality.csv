@@ -1,0 +1,16 @@
+,missing,dtype
+order_id,0,str
+order_date,0,str
+customer_id,0,str
+customer_city,413,str
+customer_age,1396,float64
+gender,0,str
+category,0,str
+product,0,str
+unit_price,0,float64
+quantity,0,int64
+discount_pct,0,int64
+payment_method,0,str
+delivery_days,275,float64
+rating,1037,float64
+returned,0,str

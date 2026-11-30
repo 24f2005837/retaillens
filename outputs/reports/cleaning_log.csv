@@ -1,0 +1,14 @@
+step,action,detail,rows_affected,rows_after
+1,Load raw file,orders_raw.csv read with pandas,0,34709
+2,Remove duplicate rows,Exact duplicates (same order exported twice),512,34197
+3,Parse dates,dd-mm-yyyy values converted to ISO dates,1709,34197
+4,Standardise category labels,"Case, spaces and '&' spacing unified (7 categories)",1233,34197
+5,Standardise payment labels,"e.g. 'upi', 'Upi ', 'COD' mapped to 6 methods",2466,34197
+6,Drop invalid quantity,Rows with quantity 0 or negative removed,136,34061
+7,Correct price outliers,Prices above 10x the product median divided by 100,51,34061
+8,Flag impossible ages,Age above 100 set to missing,68,34061
+9,Impute missing age,From the same customer's other orders; overall median if none,1424,34061
+10,Impute missing city,From the same customer's other orders; 'Unknown' if none,408,34061
+11,Impute missing delivery days,Median delivery days of the same city,272,34061
+12,Keep missing ratings,Not imputed (customer did not rate); flag column added,1021,34061
+13,Add derived columns,"revenue, gross_amount, month, weekday, festive flag, age_group",0,34061

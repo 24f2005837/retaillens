@@ -1,0 +1,79 @@
+{
+  "peak_months": {
+    "2025-10": 7665673.55,
+    "2025-11": 7391143.65,
+    "2024-10": 6896953.3
+  },
+  "lowest_month": {
+    "2024-02": 3231725.65
+  },
+  "category_revenue_share": {
+    "Electronics": 52.8,
+    "Fashion": 18.4,
+    "Home & Kitchen": 11.1,
+    "Sports": 6.1,
+    "Beauty": 5.6,
+    "Grocery": 4.0,
+    "Books": 2.0
+  },
+  "avg_orders_weekday": 44.0,
+  "avg_orders_weekend": 53.2,
+  "top_cities": {
+    "Bengaluru": 17826645.2,
+    "Delhi": 15945843.8,
+    "Mumbai": 15942853.85
+  },
+  "payment_share_pct": {
+    "UPI": 43.5,
+    "Cash on Delivery": 19.1,
+    "Credit Card": 15.7,
+    "Debit Card": 11.8,
+    "Wallet": 5.0,
+    "Net Banking": 4.8
+  },
+  "rating_by_delivery_days": {
+    "1": 4.76,
+    "2": 4.62,
+    "3": 4.42,
+    "4": 4.21,
+    "5": 3.95,
+    "6": 3.67,
+    "7": 3.42,
+    "8": 3.18,
+    "9": 2.77
+  },
+  "avg_qty_by_discount": {
+    "0": 1.36,
+    "5": 1.48,
+    "10": 1.61,
+    "15": 1.73,
+    "20": 1.82,
+    "30": 2.04
+  },
+  "order_value": {
+    "mean": 3235.34,
+    "median": 1647.3,
+    "skew": 5.41
+  },
+  "return_rate_pct": {
+    "Fashion": 11.2,
+    "Electronics": 4.8,
+    "Home & Kitchen": 4.8,
+    "Beauty": 3.7,
+    "Sports": 3.4,
+    "Books": 1.6,
+    "Grocery": 0.8
+  },
+  "kpis": {
+    "orders": 34061,
+    "customers": 3108,
+    "revenue_total": 110199079.4,
+    "revenue_2024": 51668839.3,
+    "revenue_2025": 58530240.1,
+    "yoy_growth_pct": 13.3,
+    "avg_order_value": 3235.34,
+    "return_rate_pct": 5.36,
+    "avg_rating": 4.37,
+    "festive_share_of_revenue_pct": 25.7
+  }
+}

@@ -1,0 +1,4 @@
+model,cv_mae_mean,test_mae,test_rmse,test_r2,test_mape_pct
+Linear Regression,57176.0,43537.0,57009.0,0.485,25.4
+Decision Tree,45439.0,52359.0,71944.0,0.18,29.2
+Random Forest,42992.0,46629.0,66120.0,0.308,25.8

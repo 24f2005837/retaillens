@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 rating   R-squared:                       0.233
+Model:                            OLS   Adj. R-squared:                  0.233
+Method:                 Least Squares   F-statistic:                     1253.
+Date:                Mon, 30 Nov 2026   Prob (F-statistic):               0.00
+Time:                        20:57:53   Log-Likelihood:                -32557.
+No. Observations:               33040   AIC:                         6.513e+04
+Df Residuals:                   33031   BIC:                         6.521e+04
+Df Model:                           8                                         
+Covariance Type:            nonrobust                                         
+=================================================================================================
+                                    coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------
+Intercept                         5.0102      0.013    393.912      0.000       4.985       5.035
+C(category)[T.Books]             -0.0172      0.016     -1.059      0.289      -0.049       0.015
+C(category)[T.Electronics]        0.0072      0.013      0.556      0.578      -0.018       0.033
+C(category)[T.Fashion]            0.0063      0.013      0.506      0.613      -0.018       0.031
+C(category)[T.Grocery]           -0.0046      0.014     -0.320      0.749      -0.033       0.024
+C(category)[T.Home & Kitchen]     0.0054      0.013      0.397      0.691      -0.021       0.032
+C(category)[T.Sports]             0.0302      0.016      1.845      0.065      -0.002       0.062
+delivery_days                    -0.2219      0.002   -100.023      0.000      -0.226      -0.218
+discount_pct                      0.0041      0.000     10.076      0.000       0.003       0.005
+==============================================================================
+Omnibus:                     2030.531   Durbin-Watson:                   1.970
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             2422.424
+Skew:                          -0.655   Prob(JB):                         0.00
+Kurtosis:                       3.203   Cond. No.                         106.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

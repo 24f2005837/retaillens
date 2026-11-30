@@ -1,0 +1,8 @@
+test,null_hypothesis,statistic,p_value,decision,note
+Welch two-sample t-test,Mean orders per day is the same on weekends and weekdays,t = 7.373,1.13e-12,Reject H0,weekend 53.2 vs weekday 44.0 orders/day
+One-way ANOVA,Mean rating is equal across the 7 categories,F = 2.922,0.0075,Reject H0,
+Chi-square test of independence,Return status is independent of payment method,chi2 = 60.640,8.96e-12,Reject H0,dof=5; COD return rate 7.3% vs others 4.9%
+Pearson correlation,No linear correlation between delivery days and rating,r = -0.480,< 1e-300,Reject H0,
+Spearman rank correlation,No monotonic relation between delivery days and rating,rho = -0.442,< 1e-300,Reject H0,
+Mann-Whitney U test,Order value distribution is the same in festive and regular months,U = 108503429.000,0.7293,Fail to reject H0,"medians ₹1,655 vs ₹1,644"
+Shapiro-Wilk normality test (n=500),Order value is normally distributed,W = 0.400,1.40e-37,Reject H0,justifies a non-parametric test for order value

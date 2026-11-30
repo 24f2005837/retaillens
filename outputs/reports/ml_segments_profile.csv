@@ -1,0 +1,5 @@
+segment,cluster,customers,recency_days,orders,spend,total_revenue,revenue_share_pct,customer_share_pct
+Champions,3,690,8.0,21.0,66059.9,52951881.9,48.1,22.2
+Loyal regulars,0,928,43.0,12.0,39667.0,42900416.5,38.9,29.9
+Occasional buyers,2,921,68.0,5.0,11201.6,12550134.0,11.4,29.6
+At-risk / lapsed,1,569,298.0,1.0,2388.0,1796647.0,1.6,18.3

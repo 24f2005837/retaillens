@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+plotly>=5.20
+pyspark>=3.5   # optional; needs Java 17 or later
+jupyter        # optional; for the walkthrough notebook

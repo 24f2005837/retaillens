@@ -1,0 +1,9 @@
+{
+  "r_squared": 0.233,
+  "adj_r_squared": 0.233,
+  "coef_delivery_days": -0.222,
+  "p_delivery_days": 0.0,
+  "coef_discount_pct": 0.0041,
+  "p_discount_pct": 7.602516087475616e-24,
+  "n": 33040
+}
